@@ -1,1 +1,22 @@
+Seoul Bike Demand Forecasting
+Objective
 
+Build predictive models to forecast bike rental demand.
+
+Tools
+Python
+Pandas
+Scikit-learn
+Matplotlib
+Methods
+Data Cleaning
+Feature Engineering
+Random Forest
+XGBoost
+Results
+
+The Random Forest model achieved the strongest predictive performance and identified temperature and hour of day as key demand drivers.
+
+Business Impact
+
+Improved understanding of demand patterns for staffing and bike allocation decisions.
